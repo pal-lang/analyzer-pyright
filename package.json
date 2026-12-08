@@ -1,0 +1,57 @@
+{
+  "name": "@pal-lang/analyzer-pyright",
+  "version": "0.1.0",
+  "description": "PAL analyzer plugin: callers of Python functions and methods from Pyright, shown as advisory evidence beside PAL's own references.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pal",
+    "pal-lang",
+    "pal-plugin"
+  ],
+  "homepage": "https://getpal.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pal-lang/analyzer-pyright.git"
+  },
+  "bugs": "https://github.com/pal-lang/analyzer-pyright/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/src",
+    "README.md"
+  ],
+  "pal": {
+    "plugin": 1,
+    "kind": "analyzer",
+    "id": "pyright",
+    "contract": 1,
+    "for": [
+      "python"
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@pal-lang/sdk": "0.1.0",
+    "vscode-languageserver-protocol": "^3.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "^7.0.2"
+  }
+}
