@@ -1,6 +1,6 @@
 {
   "name": "@pal-lang/analyzer-pyright",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PAL analyzer plugin: callers of Python functions and methods from Pyright, shown as advisory evidence beside PAL's own references.",
   "license": "Apache-2.0",
   "keywords": [
@@ -47,7 +47,7 @@
     "test": "npm run build && node --test \"dist/test/**/*.test.js\""
   },
   "dependencies": {
-    "@pal-lang/sdk": "0.1.0",
+    "@pal-lang/sdk": "0.1.1",
     "vscode-languageserver-protocol": "^3.18.5"
   },
   "devDependencies": {
